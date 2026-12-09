@@ -1,0 +1,15 @@
+{
+  "name": "zeta-scene-reader",
+  "version": "0.7.1",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/*.test.cjs",
+    "demo:live": "node tools/record-live-demo.cjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}

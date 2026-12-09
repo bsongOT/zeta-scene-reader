@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>대사 연출 데모 · 마지막 열차</title>
+  <link rel="icon" href="icons/32.png">
+  <link rel="stylesheet" href="demo.css">
+  <script defer src="src/effects.js"></script>
+  <script defer src="src/meaning.js"></script>
+  <script defer src="src/scene.js"></script>
+  <script defer src="src/theme.js"></script>
+  <script defer src="src/slime.js"></script>
+  <script defer src="src/stream.js"></script>
+  <script defer src="src/reader.js"></script>
+  <script defer src="src/zeta.js"></script>
+  <script defer src="src/frame.js"></script>
+  <script defer src="src/content.js"></script>
+  <script defer src="demo.js"></script>
+</head>
+<body>
+  <main data-zsr-demo>
+    <header>
+      <img src="icons/48.png" width="30" height="30" alt="">
+      <div><h1>마지막 열차</h1><p>장면이나 프리셋을 골라 재생해 보세요.</p></div>
+    </header>
+    <div class="log" role="log" aria-label="시연 대화">
+      <p class="mine" data-message-author-role="user">열차... 아직 안 왔어?</p>
+    </div>
+    <div class="composer">
+      <select id="scene" aria-label="장면 또는 프리셋"></select>
+      <button id="reply" type="button">재생</button>
+    </div>
+  </main>
+</body>
+</html>
